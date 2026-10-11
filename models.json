@@ -121,7 +121,7 @@
     "platform": "Local (CUDA)",
     "use_case": "Full-duplex conversation, real-time",
     "released": "Jan 2026",
-    "license": "MIT",
+    "license": "NVIDIA Open Model (code MIT)",
     "link": "https://github.com/NVIDIA/personaplex",
     "sample": "https://research.nvidia.com/labs/adlr/personaplex/"
   },
