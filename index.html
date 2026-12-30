@@ -156,6 +156,11 @@
             color: #fb923c;
         }
 
+        .badge-platform-CPUEmbedded {
+            background: rgba(34, 197, 94, 0.2);
+            color: #4ade80;
+        }
+
         .platform-badges {
             display: flex;
             gap: 0.4rem;
@@ -245,6 +250,7 @@
                     <option value="Apple Silicon / iOS">Apple Silicon / iOS</option>
                     <option value="Apple Silicon">Apple Silicon</option>
                     <option value="Local (CUDA)">Local (CUDA)</option>
+                    <option value="CPU / Embedded">CPU / Embedded</option>
                 </select>
             </div>
         </div>
@@ -508,6 +514,20 @@
                 "license": "MIT",
                 "link": "https://github.com/kyutai-labs/pocket-tts",
                 "sample": "https://github.com/kyutai-labs/pocket-tts"
+            },
+            {
+                "name": "Kanti Tiny",
+                "params": "0.56M",
+                "size": "254 KB",
+                "hz": "24k",
+                "voices": "1",
+                "quality": "Good",
+                "platform": "CPU / Embedded",
+                "use_case": "Offline English TTS on CPUs and microcontrollers (ESP32), C99 engine included",
+                "released": "Dec 2026",
+                "license": "Apache 2.0",
+                "link": "https://github.com/kantiai/kanti-tts",
+                "sample": "https://huggingface.co/spaces/kantiml/kanti-demo"
             }
         ];
 
@@ -523,6 +543,7 @@
             const val = parseFloat(str.replace(/[^\d.]/g, ''));
             if (str.includes('GB')) return val * 1024;
             if (str.includes('MB')) return val;
+            if (str.includes('KB')) return val / 1024;
             return 0;
         };
 

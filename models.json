@@ -250,5 +250,19 @@
     "license": "MIT",
     "link": "https://github.com/kyutai-labs/pocket-tts",
     "sample": "https://github.com/kyutai-labs/pocket-tts"
+  },
+  {
+    "name": "Kanti Tiny",
+    "params": "0.56M",
+    "size": "254 KB",
+    "hz": "24k",
+    "voices": "1",
+    "quality": "Good",
+    "platform": "CPU / Embedded",
+    "use_case": "Offline English TTS on CPUs and microcontrollers (ESP32), C99 engine included",
+    "released": "Dec 2026",
+    "license": "Apache 2.0",
+    "link": "https://github.com/kantiai/kanti-tts",
+    "sample": "https://huggingface.co/spaces/kantiml/kanti-demo"
   }
 ]

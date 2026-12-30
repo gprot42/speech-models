@@ -8,7 +8,7 @@ A comparison of text-to-speech and translation models, with a [Sopro demo implem
 
 ✨ [**View Interactive Comparison & Sorting**](https://htmlpreview.github.io/?https://github.com/gprot42/speech-models/blob/main/index.html)
 
-**Platform key:** 🍏 Apple Silicon / iOS &nbsp;|&nbsp; 🔵 Apple Silicon &nbsp;|&nbsp; 🟠 Local (CUDA)
+**Platform key:** 🍏 Apple Silicon / iOS &nbsp;|&nbsp; 🔵 Apple Silicon &nbsp;|&nbsp; 🟠 Local (CUDA) &nbsp;|&nbsp; 🟢 CPU / Embedded
 
 | Model | Params | Size | Hz | Platform | Voices | Quality | Use Case | Released | License | Link |
 |-------|--------|------|-----|----------|--------|---------|----------|----------|---------|------|
@@ -30,6 +30,7 @@ A comparison of text-to-speech and translation models, with a [Sopro demo implem
 | **Kokoro** | 82M | 350 MB | 24k | 🍏 Apple Silicon / iOS | 54 | Good | Lightweight, fast inference | Jan 2025 | Apache 2.0 | [Listen 🎵](https://huggingface.co/spaces/amphion/Kokoro-82M) \| [GitHub](https://github.com/hexgrad/kokoro) |
 | **Sopro** | 169M | ~650 MB | 24k | 🟠 Local (CUDA) | 0 + Clone | Good | Prototyping, voice cloning | Nov 2024 | Apache 2.0 | [Listen 🎵](https://github.com/samuel-vitorino/sopro) \| [GitHub](https://github.com/samuel-vitorino/sopro) |
 | **Pocket TTS** | 100M | ~400 MB | 24k | 🍏 Apple Silicon / iOS | 0 + Clone | Good | On-device CPU inference | Jan 2026 | MIT | [Listen 🎵](https://github.com/kyutai-labs/pocket-tts) \| [GitHub](https://github.com/kyutai-labs/pocket-tts) |
+| **Kanti Tiny** | 0.56M | 254 KB | 24k | 🟢 CPU / Embedded | 1 | Good | Offline English TTS on CPUs and microcontrollers (ESP32), C99 engine included | Dec 2026 | Apache 2.0 | [Listen 🎵](https://huggingface.co/spaces/kantiml/kanti-demo) \| [GitHub](https://github.com/kantiai/kanti-tts) |
 
 ### Translation Models
 
